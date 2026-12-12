@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 290" width="880" height="290" role="img" aria-labelledby="title desc">
+  <title id="title">pikwsx@github:~ 终端窗口</title>
+  <desc id="desc">深色终端窗口，依次显示 whoami、about.txt、repos 命令与一个闪烁光标</desc>
+
+  <rect width="880" height="290" rx="10" fill="#0D1117"/>
+  <rect x=".5" y=".5" width="879" height="289" rx="10" fill="none" stroke="#30363D"/>
+  <line x1="0" y1="40" x2="880" y2="40" stroke="#30363D"/>
+
+  <circle cx="24" cy="20" r="6" fill="#FF5F56"/>
+  <circle cx="46" cy="20" r="6" fill="#FFBD2E"/>
+  <circle cx="68" cy="20" r="6" fill="#27C93F"/>
+  <text x="440" y="25" fill="#8B949E" font-size="13" text-anchor="middle" font-family="monospace">pikwsx@github: ~</text>
+
+  <g font-family="'Fira Code','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="15">
+    <text x="28" y="78"  fill="#00FF9C">$</text>
+    <text x="46" y="78"  fill="#E6EDF3">whoami</text>
+    <text x="28" y="104" fill="#00FF9C">Beynon</text>
+
+    <text x="28" y="134" fill="#00FF9C">$</text>
+    <text x="46" y="134" fill="#E6EDF3">cat about.txt</text>
+    <text x="28" y="160" fill="#00FF9C">Trying to do better</text>
+
+    <text x="28" y="190" fill="#00FF9C">$</text>
+    <text x="46" y="190" fill="#E6EDF3">ls ~/repos</text>
+    <text x="28" y="216" fill="#00FF9C">Beynon/   pikwsx/</text>
+
+    <text x="28" y="250" fill="#00FF9C">$</text>
+    <rect x="46" y="237" width="9" height="17" fill="#00FF9C">
+      <animate attributeName="opacity" values="1;1;0;0" dur="1.1s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <text x="852" y="276" fill="#484F58" font-size="11" text-anchor="end" font-family="monospace">2 public repos</text>
+</svg>
